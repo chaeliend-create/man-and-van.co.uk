@@ -1,0 +1,20 @@
+# Session/tooling artifacts (not part of the site)
+.remember/
+.claude/
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+logs/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp

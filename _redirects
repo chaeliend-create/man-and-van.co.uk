@@ -1,0 +1,4 @@
+# Netlify _redirects
+# Static files and pre-built area pages are served automatically.
+# This catch-all sends unknown routes to the React app (SPA fallback).
+/*    /index.html   200

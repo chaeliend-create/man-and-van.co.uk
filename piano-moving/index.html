@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+  <script>
+(function(){
+  var p=window.location.pathname;
+  if(p.length>1&&p.endsWith('/')){
+    history.replaceState(null,'',p.slice(0,-1)+window.location.search+window.location.hash);
+  }
+})();
+</script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="/assets/index-cmKk2T3b.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BxWYqvat.css">
+    <style>
+      img[src="/logo.png"], img[src$="logo.png"], img[src="/logo-v2.png"], img[src$="logo-v2.png"] {
+        display: none !important;
+      }
+      .logo-text-bold * {
+        font-weight: 900 !important;
+      }
+    </style>
+    <title>Piano Moving London | Man and Van Hire UK</title>
+  <meta name="title" content="Piano Moving London | Man and Van Hire UK" />
+  <meta name="description" content="Professional piano moving service in London and the UK. Fully insured, available 7 days a week. Call +44 7775 554848 for a free quote." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="language" content="en-GB" />
+  <link rel="canonical" href="https://man-and-van-hire.co.uk/piano-moving" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Man and Van Hire UK" />
+  <meta property="og:title" content="Piano Moving London | Man and Van Hire UK" />
+  <meta property="og:description" content="Professional piano moving service in London and the UK. Fully insured, available 7 days a week. Call +44 7775 554848 for a free quote." />
+  <meta property="og:url" content="https://man-and-van-hire.co.uk/piano-moving" />
+  <meta property="og:image" content="https://man-and-van-hire.co.uk/images/opengraph.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Piano Moving London | Man and Van Hire UK" />
+  <meta name="twitter:description" content="Professional piano moving service in London and the UK. Fully insured, available 7 days a week. Call +44 7775 554848 for a free quote." />
+  <meta name="twitter:image" content="https://man-and-van-hire.co.uk/images/opengraph.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://man-and-van-hire.co.uk"},{"@type":"ListItem","position":2,"name":"Piano Moving","item":"https://man-and-van-hire.co.uk/piano-moving"}]}</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script>
+    (function() {
+      var areas = [
+        { region: "Central London", places: ["Westminster","Kensington","Chelsea","Mayfair","Soho","Covent Garden","Southwark","Lambeth","Islington","Camden"] },
+        { region: "North London",   places: ["Barnet","Enfield","Haringey","Waltham Forest","Highgate","Finchley","Muswell Hill","Tottenham","Edmonton","Palmers Green"] },
+        { region: "South London",   places: ["Croydon","Bromley","Lewisham","Greenwich","Merton","Sutton","Streatham","Tooting","Crystal Palace","Penge"] },
+        { region: "East London",    places: ["Hackney","Tower Hamlets","Newham","Redbridge","Barking","Dagenham","Stratford","Ilford","Romford","Bethnal Green"] },
+        { region: "West London",    places: ["Ealing","Hounslow","Hillingdon","Hammersmith","Fulham","Chiswick","Acton","Southall","Uxbridge","Hayes"] },
+        { region: "Home Counties",  places: ["Surrey","Kent","Essex","Hertfordshire","Berkshire","Buckinghamshire","Guildford","Watford","Chelmsford","Maidstone"] }
+      ];
+
+      function toSlug(s) { return s.toLowerCase().replace(/\s+/g, '-'); }
+
+      function buildSection() {
+        var sec = document.createElement('section');
+        sec.id = 'injected-locations';
+        sec.className = 'py-20 bg-muted border-b border-border';
+        sec.innerHTML = [
+          '<div class="container px-4 md:px-6">',
+            '<div class="text-center mb-12">',
+              '<h2 class="text-3xl font-extrabold text-white mb-3">Areas We Cover</h2>',
+              '<p class="text-muted-foreground text-lg max-w-2xl mx-auto">',
+                'We provide man and van hire across all London boroughs and the surrounding Home Counties.',
+                ' Same-day and weekend bookings available.',
+              '</p>',
+            '</div>',
+            '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">',
+              areas.map(function(r) {
+                return [
+                  '<div class="bg-card rounded-xl border border-border p-6">',
+                    '<h3 class="text-base font-bold text-white mb-4 flex items-center gap-2">',
+                      '<svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 shrink-0" style="color:var(--color-primary,#ea580c)" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">',
+                        '<path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>',
+                        '<path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>',
+                      '</svg>',
+                      r.region,
+                    '</h3>',
+                    '<ul class="grid grid-cols-2 gap-x-3 gap-y-1.5">',
+                      r.places.map(function(p) {
+                        return [
+                          '<li>',
+                            '<a href="/man-with-van-' + toSlug(p) + '" ',
+                               'class="text-xs text-muted-foreground hover:text-primary transition-colors flex items-center gap-1.5 group">',
+                              '<span class="w-1.5 h-1.5 rounded-full bg-primary shrink-0 group-hover:scale-125 transition-transform"></span>',
+                              p,
+                            '</a>',
+                          '</li>'
+                        ].join('');
+                      }).join(''),
+                    '</ul>',
+                  '</div>'
+                ].join('');
+              }).join(''),
+            '</div>',
+            '<div class="mt-10 text-center">',
+              '<a href="/areas-covered" ',
+                 'class="inline-flex items-center gap-2 text-primary font-semibold hover:underline">',
+                'View All Areas We Cover',
+                '<svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">',
+                  '<path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>',
+                '</svg>',
+              '</a>',
+            '</div>',
+          '</div>'
+        ].join('');
+        return sec;
+      }
+
+      function tryInject() {
+        // Only on the home page (root path)
+        if (window.location.pathname !== '/' && window.location.pathname !== '') return;
+        // Avoid double-injection
+        if (document.getElementById('injected-locations')) return;
+
+        // Find the orange CTA section by its heading text
+        var headings = document.querySelectorAll('h2');
+        for (var i = 0; i < headings.length; i++) {
+          if (headings[i].textContent.trim() === 'Ready to Book Your Move?') {
+            var ctaSection = headings[i].closest('section');
+            if (ctaSection) {
+              ctaSection.parentNode.insertBefore(buildSection(), ctaSection);
+              return;
+            }
+          }
+        }
+      }
+
+      // Hide logo image; inject van icon + bold the text sibling(s)
+      function swapLogo() {
+        if (document.getElementById('logo-bold-done')) return;
+        var imgs = document.querySelectorAll('img');
+        for (var i = 0; i < imgs.length; i++) {
+          var src = imgs[i].getAttribute('src') || '';
+          if (src.indexOf('logo') !== -1) {
+            var parent = imgs[i].parentNode;
+            if (parent) {
+              var icon = document.createElement('span');
+              icon.id = 'logo-icon';
+              icon.style.cssText = 'display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;background:linear-gradient(135deg,#ea580c,#c2410c);flex-shrink:0;margin-right:6px;';
+              icon.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="11" width="15" height="10" rx="1"/><path d="M16 11l4 4v6h-4V11z"/><circle cx="5.5" cy="20.5" r="1.5"/><circle cx="18.5" cy="20.5" r="1.5"/></svg>';
+              parent.insertBefore(icon, imgs[i]);
+              var children = parent.children;
+              for (var j = 0; j < children.length; j++) {
+                if (children[j] !== imgs[i] && children[j].id !== 'logo-icon') {
+                  children[j].classList.add('logo-text-bold');
+                }
+              }
+              var marker = document.createElement('span');
+              marker.id = 'logo-bold-done';
+              marker.style.display = 'none';
+              parent.appendChild(marker);
+            }
+            break;
+          }
+        }
+      }
+
+      // Run after React mounts — poll until the CTA section appears
+      var attempts = 0;
+      var interval = setInterval(function() {
+        swapLogo();
+        tryInject();
+        attempts++;
+        if (document.getElementById('injected-locations') || attempts > 100) {
+          clearInterval(interval);
+        }
+      }, 100);
+
+      // Also re-inject on SPA navigation (popstate)
+      window.addEventListener('popstate', function() {
+        setTimeout(function() {
+          var old = document.getElementById('injected-locations');
+          if (old) old.remove();
+          tryInject();
+        }, 300);
+      });
+
+      // Patch history.pushState / replaceState for client-side navigation
+      ['pushState','replaceState'].forEach(function(method) {
+        var orig = history[method];
+        history[method] = function() {
+          orig.apply(this, arguments);
+          setTimeout(function() {
+            var old = document.getElementById('injected-locations');
+            if (old) old.remove();
+            attempts = 0;
+            clearInterval(interval);
+            interval = setInterval(function() {
+              tryInject();
+              attempts++;
+              if (document.getElementById('injected-locations') || attempts > 100) {
+                clearInterval(interval);
+              }
+            }, 100);
+          }, 300);
+        };
+      });
+    })();
+    </script>
+  
+<script src="/cookie-consent.js" defer></script>
+<script src="/blog-nav.js" defer></script>
+</body>
+</html>
